@@ -68,13 +68,6 @@ Also: SQL · SQLAlchemy · Jinja2 · Chart.js · pytest
 
 ## 📊 Stats
 
-<a href="https://github.com/anuraghazra/github-readme-stats">
-  <img height="200" align="center" src="https://github-readme-stats.vercel.app/api?username=brunomartins009&show_icons=true&theme=radical&include_all_commits=true&count_private=true" />
-</a>
-<a href="https://github.com/anuraghazra/github-readme-stats">
-  <img height="200" align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=brunomartins009&layout=donut&theme=radical" />
-</a>
-
 <br><br>
 
 <picture>
